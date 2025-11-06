@@ -1,0 +1,25 @@
+{
+  "name": "@webuy/markFiles-vue2",
+  "version": "1.4.6",
+  "license": "ISC",
+  "main": "dist/index.bundle.js",
+  "module": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "maintainers": [
+    "huangyang",
+    "haili"
+  ],
+  "peerDependencies": {
+    "vue-template-compiler": "^2.6.12"
+  },
+  "dependencies": {
+    "@webuy/markFiles-shared": "^1.4.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "vue-template-compiler": "2.6.12"
+  },
+  "gitHead": "b7615374602646940b8b3e38b97f6012e8717961"
+}

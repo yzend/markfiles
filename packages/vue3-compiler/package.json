@@ -1,0 +1,20 @@
+{
+  "name": "@webuy/markFiles-vue3",
+  "version": "1.4.6",
+  "license": "ISC",
+  "main": "dist/index.bundle.js",
+  "module": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "maintainers": [
+    "huangyang",
+    "haili"
+  ],
+  "dependencies": {
+    "@vue/compiler-core": "^3.4.0",
+    "@vue/compiler-sfc": "^3.5.18",
+    "@webuy/markFiles-shared": "^1.4.6"
+  },
+  "gitHead": "b7615374602646940b8b3e38b97f6012e8717961"
+}

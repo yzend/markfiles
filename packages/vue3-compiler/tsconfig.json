@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "composite": false,
+    "outDir": "dist",
+    "rootDir": "src",
+    "types": ["@webuy/markFiles-shared", "node"], // 类型声明
+    "paths": {
+      "@webuy/markFiles-shared": ["../shared/src"], // 本地路径映射
+    }
+  },
+  "include": ["src"],
+}
